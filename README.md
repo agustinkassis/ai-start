@@ -17,6 +17,7 @@ Boilerplate para el hackathon **AI AGENTS** de [La Crypta](https://lacrypta.dev)
 | LLM | [Vercel AI SDK **v6**](https://ai-sdk.dev) — Claude (Opus 4.8 por defecto) |
 | Proveedores | Claude Code (suscripción) · Anthropic · OpenAI · [Vercel AI Gateway](https://vercel.com/ai-gateway) |
 | Lightning | [`@getalby/sdk`](https://github.com/getAlby/js-sdk) (NWC / NIP-47) |
+| Wallet para agentes/backends | [`agentic-aqua`](https://github.com/jan3dev/agentic-aqua) — BTC onchain, Lightning, Liquid BTC, USDt y swaps |
 | Nostr | [`nostr-tools`](https://github.com/nbd-wtf/nostr-tools) |
 
 ## Requisitos
